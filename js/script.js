@@ -6,7 +6,7 @@ document.getElementById("menu-toggle").addEventListener("click", function() {
 });
 
 const dynamicText = document.querySelector("h3 span");
-const words = ["Developer", "Designer"];
+const words = ["Developer", "Designer, Administrator"];
 
 let wordIndex = 0;
 let charIndex = 0;
